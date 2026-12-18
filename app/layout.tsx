@@ -12,7 +12,8 @@ import { Header } from "@/components/Header";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
+  // Until launch the share picture has to load from the Vercel address
+  metadataBase: new URL(site.live ? site.url : "https://briankohatsu.vercel.app"),
   title: { default: site.title, template: "%s | Brian Kohatsu" },
   description: site.description,
   openGraph: { type: "website", siteName: site.name, images: [{ url: "/share.jpg", width: 1200, height: 630, alt: "Brian Kohatsu on stage" }] },

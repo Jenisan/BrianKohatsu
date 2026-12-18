@@ -32,7 +32,7 @@ export const site = {
     origin: GT,
     slug,
     shows: `${GT}/embed/acts/${slug}?theme=dark&accent=ffa31a&limit=50`,
-    book: `${GT}/embed/acts/${slug}/book?theme=dark&accent=ffa31a`,
+    book: `${GT}/embed/acts/${slug}/book?theme=dark&accent=ffa31a&title=0`,
     fans: `${GT}/acts/${slug}/fans`,
     review: `${GT}/acts/${slug}/review`,
     calendar: `webcal://app.gigtools.net/acts/${slug}/calendar.ics`,
