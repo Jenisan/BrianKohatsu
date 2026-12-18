@@ -9,6 +9,7 @@ import "@fontsource/barlow-condensed/latin-700.css";
 import "@fontsource/barlow-condensed/latin-800.css";
 import "./globals.css";
 import { Header } from "@/components/Header";
+import { PoweredBy } from "@/components/PoweredBy";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -47,6 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <a href={site.social.linkedin}>LinkedIn</a>
             <a href={site.links.collective}>Clean Comedy Collective</a>
           </div>
+          <PoweredBy />
         </footer>
         <Analytics />
       </body>
